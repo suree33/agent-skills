@@ -1,5 +1,7 @@
 # Agent Skills
 
+**【アーカイブ済】このリポジトリは [suree33/dotfiles](https://github.com/suree33/dotfiles/tree/main/skills) に移行済みです。**
+
 ## インストール
 
 ```sh
